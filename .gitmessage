@@ -1,0 +1,22 @@
+# <type>(<scope>): <subject>
+#
+# <body>
+#
+# --- type ---
+# feat:     新機能
+# fix:      バグ修正
+# docs:     ドキュメント変更
+# style:    フォーマット変更
+# refactor: リファクタリング
+# perf:     パフォーマンス改善
+# test:     テスト追加・修正
+# chore:    その他の変更
+# revert:   コミット取り消し
+#
+# --- scope (optional) ---
+# stats:    統計モデリング
+# viz:      可視化
+# data:     データ処理
+# cli:      コマンドラインインターフェース
+# api:      API
+# examples: サンプルコード

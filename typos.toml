@@ -1,0 +1,13 @@
+[files]
+extend-exclude = [
+  "ext/",
+  "third_party/",
+  "build/",
+  "*.csv",
+  "*.rds",
+  "*.RData",
+]
+
+[default.extend-identifiers]
+
+[default.extend-words]

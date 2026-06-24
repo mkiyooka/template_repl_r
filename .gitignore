@@ -1,0 +1,53 @@
+# R session files
+.Rhistory
+.Rapp.history
+.RData
+.Ruserdata
+
+# R project files
+.Rproj.user/
+
+# R package build artifacts
+*.tar.gz
+*.Rcheck/
+
+# R library (renv)
+renv/library/
+renv/staging/
+
+# pixi
+.pixi/
+
+# Byte-compiled / cache
+*.o
+*.so
+*.dll
+
+# Coverage reports
+htmlcov/
+coverage.xml
+.coverage
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# Environments
+.env
+.envrc
+.venv/
+env/
+
+# IDE, editor, and system files
+.idea/
+.DS_Store
+Thumbs.db
+
+# environment variables
+/mise.toml
+/.mise.toml
+/.envrc
+/.env
+
+# Documentation build
+docs/_build/
+_site/

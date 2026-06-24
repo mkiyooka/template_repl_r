@@ -1,0 +1,33 @@
+[workspace]
+name = "template-repl-r"
+version = "0.0.0"
+description = "R REPL application template"
+channels = ["conda-forge"]
+platforms = ["linux-64", "osx-arm64", "win-64"]
+
+[dependencies]
+r-base = ">=4.4,<5"
+r-tidyverse = "*"
+r-testthat = ">=3.0"
+r-cli = "*"
+r-lintr = "*"
+python = ">=3.12"
+
+[pypi-dependencies]
+commitizen = ">=4.8"
+
+[tasks]
+repl = { cmd = "R --no-save --no-restore", description = "Start R interactive session" }
+run = { cmd = "Rscript src/main.R", description = "Run main R script" }
+test = { cmd = "Rscript tests/testthat.R", description = "Run tests with testthat" }
+lint = { cmd = "Rscript -e \"lintr::lint_dir('src')\"", description = "Lint R code" }
+format = { cmd = "air format src/ tests/", description = "Format R code with Air" }
+check = { cmd = "pixi run format && pixi run lint && pixi run test", description = "Run all quality checks" }
+
+[feature.dev.dependencies]
+r-devtools = "*"
+r-roxygen2 = "*"
+r-covr = "*"
+
+[environments]
+dev = ["dev"]

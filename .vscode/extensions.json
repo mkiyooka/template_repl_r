@@ -1,0 +1,17 @@
+{
+    "recommendations": [
+        // R拡張
+        "REditorSupport.r",
+        "Posit.air-vscode",
+        // TOML拡張
+        "tamasfe.even-better-toml",
+        "tombi-toml.tombi",
+        // Markdown拡張
+        "DavidAnson.vscode-markdownlint",
+        "TakumiI.markdowntable",
+        // 汎用拡張
+        "esbenp.prettier-vscode",
+        "tekumara.typos-vscode",
+        "usernamehw.errorlens"
+    ]
+}

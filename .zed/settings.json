@@ -1,0 +1,59 @@
+{
+    // ========================================
+    // Remote Settings (Keep in repository)
+    // - Source Code
+    // - Terminal
+    // - Tasks
+    // - Language Servers
+    // ========================================
+    "lsp": {
+        "r": {
+            "binary": {
+                "path": "R",
+                "arguments": ["--slave", "-e", "languageserver::run()"]
+            }
+        }
+    },
+    "languages": {
+        "R": {
+            "language_servers": ["r"],
+            "format_on_save": "on",
+            "tab_size": 2
+        },
+        "JSON": {
+            "tab_size": 4,
+            "format_on_save": "on"
+        },
+        "JSONC": {
+            "tab_size": 4,
+            "format_on_save": "on"
+        },
+        "TOML": {
+            "format_on_save": "on",
+            "formatter": "language_server"
+        },
+        "Markdown": {
+            "format_on_save": "on",
+            "formatter": "language_server"
+        }
+    },
+    "file_scan_exclusions": [
+        "**/.git",
+        "**/.svn",
+        "**/.hg",
+        "**/.jj",
+        "**/CVS",
+        "**/.DS_Store",
+        "**/Thumbs.db",
+        "**/.pixi",
+        "**/.Rproj.user",
+        "**/.Rhistory",
+        "**/.RData",
+        "**/renv/library",
+        "**/.cache"
+    ]
+
+    // ========================================
+    // Local Settings (For local development)
+    // ========================================
+}

@@ -1,0 +1,69 @@
+{
+    /* R file settings */
+    "[r]": {
+        "editor.rulers": [80],
+        "editor.formatOnSave": true,
+        "editor.defaultFormatter": "Posit.air-vscode"
+    },
+
+    /* R language server */
+    "r.lsp.enabled": true,
+    "r.rterm.option": ["--no-save", "--no-restore"],
+    "r.bracketedPaste": true,
+
+    /* toml file settings */
+    "[toml]": {
+        "editor.defaultFormatter": "tombi-toml.tombi",
+        "editor.formatOnSave": true
+    },
+
+    /* json, jsonc */
+    "[json][jsonc]": {
+        "editor.defaultFormatter": "esbenp.prettier-vscode",
+        "editor.formatOnSave": true
+    },
+
+    /* yaml */
+    "[yaml]": {
+        "editor.defaultFormatter": "esbenp.prettier-vscode",
+        "editor.formatOnSave": true
+    },
+
+    /* markdown */
+    "[markdown]": {
+        "editor.defaultFormatter": "DavidAnson.vscode-markdownlint",
+        "editor.formatOnSave": true,
+        "editor.wordWrap": "on",
+        "editor.quickSuggestions": {
+            "comments": "off",
+            "strings": "off",
+            "other": "off"
+        }
+    },
+    "markdown-preview-enhanced.breakOnSingleNewLine": false,
+
+    "files.associations": {
+        ".clang-format": "yaml",
+        ".clang-tidy": "yaml",
+        ".clangd": "yaml",
+        "dprint.json": "jsonc",
+        "settings.json": "jsonc"
+    },
+
+    /* ignore, exclude settings */
+    "files.exclude": {
+        "**/.pixi": true,
+        "**/.Rproj.user": true,
+        "**/.Rhistory": true,
+        "**/.RData": true
+    },
+    "files.watcherExclude": {
+        "**/.pixi": true,
+        "**/.Rproj.user": true
+    },
+    "search.exclude": {
+        "**/.pixi": true,
+        "**/.Rproj.user": true,
+        "**/renv/library": true
+    }
+}
